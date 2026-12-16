@@ -1,8 +1,9 @@
 {
-  "latestVersionCode": 22,
-  "latestVersionName": "0.22",
-  "minSupportedVersionCode": 22,
-  "apkUrl": "https://github.com/atzedek/callrectz/releases/download/v0.22/CallRecTz-0.22.apk",
-  "sha256": "860380e09e4bec1c02e5e9226d09e4ac1846f862dd54485b309e6b2a2ae0cdf8",
-  "changelogHe": "פרימיום זמין עכשיו לרכישה: 32 ₪ לשנה, בתשלום מאובטח דרך Grow. כולל הקלטת שיחות WhatsApp, פורמטים MP3 ו־OGG והחרגות. אחרי התשלום מפתח הרישיון נשלח במייל, ומדביקים אותו בהגדרות, פרימיום."
+  "latestVersionCode": 23,
+  "latestVersionName": "0.23",
+  "minSupportedVersionCode": 23,
+  "apkUrl": "https://github.com/atzedek/callrectz/releases/download/v0.23/CallRecTz-0.23.apk",
+  "sha256": "710afdfa083755f495733e24b4ba038cb3db115f169713d14e01575d71ec7270",
+  "changelogHe": "נגינה: ההקלטה נעצרת כשמנתקים אוזניות או כשמתחילה שיחה. הקלטה שנקטעה כי האפליקציה נסגרה באמצע שיחה חוזרת לרשימה בפתיחה הבאה. שמירה מהירה יותר בלי הרשאת יומן שיחות. דוח התקלות מסביר למה הקלטה לא התחילה. שיפורי יציבות.",
+  "changelog": "Playback pauses when headphones are unplugged or a call comes in. A recording cut off because the app was closed during a call returns to the list the next time you open the app. Faster saving without call log permission. The diagnostic report explains why a recording could not start. Stability improvements."
 }
