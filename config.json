@@ -1,7 +1,7 @@
 {
   "proPurchaseEnabled": false,
   "checkoutUrl": "",
-  "growPurchaseEnabled": true,
+  "growPurchaseEnabled": false,
   "growCheckoutUrl": "https://pay.grow.link/NTc1Mzc~827784f8156c2520255666fa75b9aebc-NDE3MDc3Mw",
   "revokedOwners": []
 }
